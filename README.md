@@ -50,6 +50,23 @@ Another challenge was achieving neutral buoyancy with the submarine. Ballast wei
 
 <h2>Photos</h2>
 
+<p align="center">
+RC Submarine Live Demonstration: <br/>
+<img src="https://i.imgur.com/ctj2AEP.jpeg" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Submarine Internals:  <br/>
+<img src="https://i.imgur.com/ForyJcA.jpeg" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Magnetic Coupling: <br/>
+<img src="https://i.imgur.com/uzjiMlG.jpeg" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Submarine Wiring Diagram:  <br/>
+<img src="https://i.imgur.com/ED5Lwl5.jpeg" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+
 <!--
  ```diff
 - text in red
