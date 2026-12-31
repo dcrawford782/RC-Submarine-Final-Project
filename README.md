@@ -3,7 +3,7 @@
  ### [YouTube Demonstration](https://youtube.com/shorts/Gqr0YU9hOyk)
 
 <h2>Description</h2>
-My pick for the Mechatronics Final Project was to build a working submarine with an Arduino operated by an external controller. To achieve this, I would use a heavy-duty Rubbermaid Tupperware box to act as a hull. The stepper motor drives a custom 3D-printed rack and pinion assembly attached to the plunger of a 60mL syringe. By extending or retracting the plunger, water is drawn into or out of the ballast chamber, changing the submarine's density. 
+The submarine is controlled with an Arduino microcontroller, operated by an external Radio controller. To achieve this,  a heavy-duty Rubbermaid Tupperware box was utilized to act as a hull. The stepper motor drives a custom 3D-printed rack and pinion assembly attached to the plunger of a 60mL syringe. By extending or retracting the plunger, water is drawn into or out of the ballast chamber, changing the submarine's density. 
 
 Control logic is processed on an Arduino Mega, which translates incoming Radio Frequency commands from the 40MHz submarine motherboard into L298N driver outputs and stepper step counts. The submarine’s rear motors are powered with one 2S 7.4V LiPo battery pack to handle high current demands from the thrusters under water resistance. The building process focused heavily on waterproofing. 14-gauge copper conductors were fitted with heat-shrink insulation to safely bridge the LiPo battery to the motor driver terminals. To eliminate mechanical shaft seal leaks, magnetic drive couplings were employed, allowing internal DC motor rotation to transfer torque through the acrylic hull directly to the external 3D-printed thruster shafts and counter-rotating RC propellers.
 
